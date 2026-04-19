@@ -78,7 +78,7 @@ def download_pdf(city_name: str, epaper_id: str):
                 try:
                     upload_to_s3(
                         file_name=pdf_path,
-                        bucket="hectaharshit",
+                        bucket="hectatmp",
                         object_name=f"full_newspaper/{pdf_filename}"
                     )
                     cleanup_files(download_folder, [pdf_filename])
